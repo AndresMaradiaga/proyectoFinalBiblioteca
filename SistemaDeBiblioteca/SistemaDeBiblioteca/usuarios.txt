@@ -1,0 +1,4 @@
+1|Admin|admin@biblioteca.cr|123|Administrador
+2|María|maria@biblioteca.cr|123|Empleado
+3|Juan Pérez|juan@gmail.com|123|Lector
+4|Ana Soto|ana@estudiante.cr|123|Lector

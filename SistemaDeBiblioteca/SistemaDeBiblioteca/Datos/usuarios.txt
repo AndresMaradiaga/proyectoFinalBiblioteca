@@ -1,0 +1,8 @@
+1|Admin|admin@biblioteca.cr|123|Administrador
+2|María|maria@biblioteca.cr|123|Empleado
+3|Juan Pérez|juan@gmail.com|123|Lector
+4|Ana Soto|ana@estudiante.cr|123|Lector
+5|Probando|probando@gmail.com|123|Administrador
+6|Pablo|pablo@gmail.com|1234|Empleado
+7|Marios|marios@gmail.com|1234|Empleado
+8|Andres Maradiaga|maradiaga@gmail.com|123|Administrador
